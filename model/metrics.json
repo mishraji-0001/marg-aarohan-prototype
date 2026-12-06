@@ -1,0 +1,87 @@
+{
+  "rows": 6000,
+  "train_rows": 4800,
+  "test_rows": 1200,
+  "test_accuracy": 0.8525,
+  "cv_mean": 0.8478,
+  "cv_std": 0.011,
+  "cv_folds": [
+    0.8458,
+    0.855,
+    0.8583,
+    0.8525,
+    0.8275
+  ],
+  "classes": [
+    "LOW",
+    "MODERATE",
+    "HIGH",
+    "CRITICAL"
+  ],
+  "per_class_f1": {
+    "LOW": 0.916,
+    "MODERATE": 0.839,
+    "HIGH": 0.777,
+    "CRITICAL": 0.667
+  },
+  "confusion_matrix": [
+    [
+      428,
+      42,
+      0,
+      0
+    ],
+    [
+      36,
+      399,
+      47,
+      0
+    ],
+    [
+      0,
+      28,
+      172,
+      14
+    ],
+    [
+      0,
+      0,
+      10,
+      24
+    ]
+  ],
+  "feature_importance": [
+    [
+      "surface_quality",
+      0.2577
+    ],
+    [
+      "visibility_m",
+      0.2341
+    ],
+    [
+      "curve_severity",
+      0.1876
+    ],
+    [
+      "has_warning_sign",
+      0.0963
+    ],
+    [
+      "traffic_density",
+      0.0863
+    ],
+    [
+      "rainfall_mm",
+      0.0692
+    ],
+    [
+      "speed_limit_kmph",
+      0.0538
+    ],
+    [
+      "is_night",
+      0.0151
+    ]
+  ]
+}
